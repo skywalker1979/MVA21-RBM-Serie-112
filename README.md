@@ -24,7 +24,7 @@ L'attuatore è in funzione da un pò di tempo presso la mia abitazione e funzion
 
 ![adattatore1](https://github.com/user-attachments/assets/ee03c7b8-dc8b-4b9f-bd62-d2457aa1c160)
 
-![Foto 07-04-25, 21 58 38](https://github.com/user-attachments/assets/52501879-66cd-470b-9226-796eda091e4e)
+![Foto 07-04-25, 21 58 38](immagini/montaggio-adattatore1.jpg)
 
 
 
@@ -47,7 +47,7 @@ il tutto va montato come da foto.
 
 Servono inoltre 4 viti m3 da 20mm. + bulloni 
 
-<img width="295" height="576" alt="Foto 16-05-26, 11 25 39" src="https://github.com/user-attachments/assets/3b449a9e-db92-4857-887f-f94d9645a1db" />
+<img width="295" height="576" alt="Foto 16-05-26, 11 25 39" src="immagini/montaggio-adattatore2.jpg" />
 
 Ho usato per entrambi i raccordi PETG perchè con il primo adattatore c'erano problemi di temperatura. Serve verificare se sia possibile stampare in PLA o altri materiali perchè comunque l'attuatore scalda.
 Mi sento di suggerire di rimanere su PETG, salvo che il cilindro centrale, che è l'unico pezzo a contatto diretto con l'attuatore termico non venga creato con materiali differenti.  (metallo...es rondelle?)
